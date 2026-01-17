@@ -1,0 +1,120 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8; 
+  color: #333333; 
+  margin: 0;
+}
+
+
+header {
+  background: #2c3e50;
+  color: #ffffff; 
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: #ffffff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #e67e22; 
+}
+
+
+.card {
+  background: #ffffff;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+.lesson {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.lesson:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+
+.center {
+  text-align: center;
+}
+
+
+.profile {
+  width: 150px;
+  border-radius: 50%;
+  border: 3px solid #2c3e50;
+}
+
+
+.bar {
+  background: #ddd;
+  height: 20px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+
+.html { width: 75%; background: #e67e22; } /* orange */
+.css { width: 60%; background: #3498db; } /* blue */
+.js { width: 10%; background: #f1c40f; } /* yellow */
+
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #2c3e50;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #34495e;
+}
+
+
+.source {
+  font-size: 0.85em;
+  color: #777777;
+  margin-top: 10px;
+}
+
+
+.accent {
+  color: #e67e22;
+  font-weight: bold;
+}
